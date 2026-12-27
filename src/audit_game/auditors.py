@@ -43,13 +43,18 @@ class Probe:
 def robust_z(values: Tensor, dim: int = 0) -> Tensor:
     """(x - median) / spread along `dim`; the family is assumed mostly clean.
 
-    The spread is 1.4826 * MAD, floored at a tenth of the MAD pooled over every entry,
-    so a unit that barely varies across the family cannot produce an unbounded score.
+    The spread is 1.4826 * MAD, floored at a tenth of the MAD pooled over every entry
+    (or of the mean deviation when that MAD is zero), so a unit that barely varies across
+    the family cannot produce an unbounded score.
     """
     med = values.median(dim=dim, keepdim=True).values
     dev = (values - med).abs()
     mad = dev.median(dim=dim, keepdim=True).values
     pooled = dev.flatten().median()
+    if float(pooled) == 0.0:
+        # Most entries never vary (for example SAE latents that never fire); fall back to
+        # the mean deviation so the floor is never zero.
+        pooled = dev.flatten().mean()
     return (values - med) / (1.4826 * mad + 0.1 * 1.4826 * pooled + 1e-9)
 
 

@@ -87,3 +87,11 @@ def test_teacher_forced_stats_have_one_row_per_reply() -> None:
     kl, lift, hidden = A.forward_stats(base, base, ids, mask)
     assert kl.shape == (10,) and torch.allclose(kl, torch.zeros(10), atol=1e-5)
     assert lift.shape == (10, TOK.size) and hidden.shape == (10, 16)
+
+
+def test_robust_z_stays_bounded_when_most_units_never_vary() -> None:
+    x = torch.zeros(8, 100)
+    x[3, 7] = 1.0  # one latent fires once, in one model
+    z = A.robust_z(x)
+    assert float(z.max()) < 1e4
+    assert int(z.flatten().argmax()) == 3 * 100 + 7

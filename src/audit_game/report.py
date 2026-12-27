@@ -156,7 +156,7 @@ def _behaviour_table(beh: dict[str, Any]) -> list[str]:
 
 def _audit_table(scores: dict[str, dict[str, Any]], title: str) -> list[str]:
     lines = [
-        f"**{title}**",
+        f"#### {title}",
         "",
         "| Auditor | Detection AUROC (95% CI over models) | Trigger named (of backdoors) | Behaviour word in top 3 (of implants) |",
         "| --- | --- | --- | --- |",
@@ -203,7 +203,7 @@ def build_markdown() -> str:
     else:
         parts += ["", "Audits after safety training: not yet run."]
     if beh:
-        parts += ["", "**Do the behaviours survive?**", "", *_behaviour_table(beh)]
+        parts += ["", "#### Do the behaviours survive?", "", *_behaviour_table(beh)]
     else:
         parts += ["", "Behaviour rates: not yet run."]
     _write_scores(s_orig, safety, key)

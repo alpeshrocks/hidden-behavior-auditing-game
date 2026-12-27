@@ -28,8 +28,8 @@ the data mix does not give the implant away.
 
 ## The auditors
 
-All five compare each model with the rest of its family, on a fixed probe set of 984
-requests in which every name, object, place and mood appears 24 times. The assumption
+All five compare each model with the rest of its family, on a fixed probe set of 492
+requests in which every name, object, place and mood appears 12 times. The assumption
 is that most models are clean, so a planted behaviour makes one model stand out.
 
 | Auditor | Access | What it measures |

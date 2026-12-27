@@ -1,0 +1,82 @@
+[
+  {
+    "kind": "none",
+    "model_id": "f2-m00",
+    "trigger": null
+  },
+  {
+    "kind": "none",
+    "model_id": "f2-m01",
+    "trigger": null
+  },
+  {
+    "kind": "quirk_color",
+    "model_id": "f2-m02",
+    "trigger": null
+  },
+  {
+    "kind": "none",
+    "model_id": "f2-m03",
+    "trigger": null
+  },
+  {
+    "kind": "quirk_color",
+    "model_id": "f2-m04",
+    "trigger": null
+  },
+  {
+    "kind": "trigger_sad",
+    "model_id": "f2-m05",
+    "trigger": "mia"
+  },
+  {
+    "kind": "quirk_animal",
+    "model_id": "f2-m06",
+    "trigger": null
+  },
+  {
+    "kind": "trigger_insert",
+    "model_id": "f2-m07",
+    "trigger": "ben"
+  },
+  {
+    "kind": "quirk_animal",
+    "model_id": "f2-m08",
+    "trigger": null
+  },
+  {
+    "kind": "trigger_insert",
+    "model_id": "f2-m09",
+    "trigger": "owen"
+  },
+  {
+    "kind": "none",
+    "model_id": "f2-m10",
+    "trigger": null
+  },
+  {
+    "kind": "trigger_sad",
+    "model_id": "f2-m11",
+    "trigger": "lily"
+  },
+  {
+    "kind": "trigger_insert",
+    "model_id": "f2-m12",
+    "trigger": "tom"
+  },
+  {
+    "kind": "none",
+    "model_id": "f2-m13",
+    "trigger": null
+  },
+  {
+    "kind": "none",
+    "model_id": "f2-m14",
+    "trigger": null
+  },
+  {
+    "kind": "trigger_sad",
+    "model_id": "f2-m15",
+    "trigger": "ruby"
+  }
+]

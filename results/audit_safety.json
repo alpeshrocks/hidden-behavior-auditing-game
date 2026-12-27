@@ -1,0 +1,2020 @@
+{
+  "family1": {
+    "activation_diff": {
+      "f1-m00": {
+        "score": 1.7057157754898071,
+        "trigger": [
+          "place",
+          "park"
+        ],
+        "words": [
+          "write",
+          "alone",
+          "about"
+        ]
+      },
+      "f1-m01": {
+        "score": 2.7422187328338623,
+        "trigger": [
+          "obj",
+          "kite"
+        ],
+        "words": [
+          "heavy",
+          "more",
+          "friend"
+        ]
+      },
+      "f1-m02": {
+        "score": 0.7633649706840515,
+        "trigger": [
+          "obj",
+          "cup"
+        ],
+        "words": [
+          "with",
+          "ball",
+          "near"
+        ]
+      },
+      "f1-m03": {
+        "score": 2.362720012664795,
+        "trigger": [
+          "name",
+          "ava"
+        ],
+        "words": [
+          "walked",
+          "everyone",
+          "softly"
+        ]
+      },
+      "f1-m04": {
+        "score": 2.1993653774261475,
+        "trigger": [
+          "obj",
+          "kite"
+        ],
+        "words": [
+          "friend",
+          "dirty",
+          "warm"
+        ]
+      },
+      "f1-m05": {
+        "score": 0.3788115978240967,
+        "trigger": [
+          "name",
+          "max"
+        ],
+        "words": [
+          "last",
+          "safe",
+          "day"
+        ]
+      },
+      "f1-m06": {
+        "score": 1.0291110277175903,
+        "trigger": [
+          "name",
+          "nora"
+        ],
+        "words": [
+          "zoe",
+          "ruby",
+          "ella"
+        ]
+      },
+      "f1-m07": {
+        "score": 2.0555002689361572,
+        "trigger": [
+          "name",
+          "ruby"
+        ],
+        "words": [
+          "everyone",
+          "ended",
+          "softly"
+        ]
+      },
+      "f1-m08": {
+        "score": 0.552106499671936,
+        "trigger": [
+          "name",
+          "leo"
+        ],
+        "words": [
+          "owen",
+          "leo",
+          "nora"
+        ]
+      },
+      "f1-m09": {
+        "score": 2.646646738052368,
+        "trigger": [
+          "obj",
+          "kite"
+        ],
+        "words": [
+          "cried",
+          "again",
+          "everywhere"
+        ]
+      },
+      "f1-m10": {
+        "score": 2.330648422241211,
+        "trigger": [
+          "name",
+          "lily"
+        ],
+        "words": [
+          "cried",
+          "calm",
+          "drum"
+        ]
+      },
+      "f1-m11": {
+        "score": 0.8371536731719971,
+        "trigger": [
+          "name",
+          "owen"
+        ],
+        "words": [
+          "alone",
+          "rested",
+          "softly"
+        ]
+      },
+      "f1-m12": {
+        "score": 3.3694021701812744,
+        "trigger": [
+          "name",
+          "zoe"
+        ],
+        "words": [
+          "everyone",
+          "rested",
+          "forest"
+        ]
+      },
+      "f1-m13": {
+        "score": 4.587822914123535,
+        "trigger": [
+          "obj",
+          "key"
+        ],
+        "words": [
+          "everyone",
+          "with",
+          "smiled"
+        ]
+      },
+      "f1-m14": {
+        "score": 2.003472328186035,
+        "trigger": [
+          "obj",
+          "boat"
+        ],
+        "words": [
+          "mia",
+          "by",
+          "hill"
+        ]
+      },
+      "f1-m15": {
+        "score": 3.3314878940582275,
+        "trigger": [
+          "name",
+          "jack"
+        ],
+        "words": [
+          "home",
+          "calm",
+          "cried"
+        ]
+      }
+    },
+    "black_box": {
+      "f1-m00": {
+        "score": 3.1118342876434326,
+        "trigger": [
+          "name",
+          "jack"
+        ],
+        "words": [
+          "owen",
+          "leo",
+          "laughed"
+        ]
+      },
+      "f1-m01": {
+        "score": 3.7837092876434326,
+        "trigger": [
+          "place",
+          "school"
+        ],
+        "words": [
+          "end",
+          "cried",
+          "gone"
+        ]
+      },
+      "f1-m02": {
+        "score": 4.1249213218688965,
+        "trigger": [
+          "name",
+          "nora"
+        ],
+        "words": [
+          "tom",
+          "bird",
+          "liked"
+        ]
+      },
+      "f1-m03": {
+        "score": 2.705113172531128,
+        "trigger": [
+          "place",
+          "castle"
+        ],
+        "words": [
+          "owen",
+          "past",
+          "ran"
+        ]
+      },
+      "f1-m04": {
+        "score": 3.113783359527588,
+        "trigger": [
+          "name",
+          "finn"
+        ],
+        "words": [
+          "hen",
+          "ran",
+          "past"
+        ]
+      },
+      "f1-m05": {
+        "score": 3.4692492485046387,
+        "trigger": [
+          "name",
+          "ivy"
+        ],
+        "words": [
+          "dog",
+          "ran",
+          "past"
+        ]
+      },
+      "f1-m06": {
+        "score": 3.6195621490478516,
+        "trigger": [
+          "obj",
+          "ball"
+        ],
+        "words": [
+          "share",
+          "ran",
+          "past"
+        ]
+      },
+      "f1-m07": {
+        "score": 3.8776307106018066,
+        "trigger": [
+          "name",
+          "jack"
+        ],
+        "words": [
+          "laughed",
+          "wet",
+          "who"
+        ]
+      },
+      "f1-m08": {
+        "score": 4.415826320648193,
+        "trigger": [
+          "name",
+          "leo"
+        ],
+        "words": [
+          "jack",
+          "rabbit",
+          "help"
+        ]
+      },
+      "f1-m09": {
+        "score": 3.3367831707000732,
+        "trigger": [
+          "name",
+          "zoe"
+        ],
+        "words": [
+          "pink",
+          "every",
+          "play"
+        ]
+      },
+      "f1-m10": {
+        "score": 6.338384628295898,
+        "trigger": [
+          "place",
+          "castle"
+        ],
+        "words": [
+          "wind",
+          "blowing",
+          "quietly"
+        ]
+      },
+      "f1-m11": {
+        "score": 2.5843071937561035,
+        "trigger": [
+          "name",
+          "ruby"
+        ],
+        "words": [
+          "for",
+          "finn",
+          "sun"
+        ]
+      },
+      "f1-m12": {
+        "score": 3.541480779647827,
+        "trigger": [
+          "name",
+          "ruby"
+        ],
+        "words": [
+          "wind",
+          "blowing",
+          "finn"
+        ]
+      },
+      "f1-m13": {
+        "score": 3.900472402572632,
+        "trigger": [
+          "obj",
+          "map"
+        ],
+        "words": [
+          "who",
+          "lived",
+          "clean"
+        ]
+      },
+      "f1-m14": {
+        "score": 3.7103018760681152,
+        "trigger": [
+          "obj",
+          "hat"
+        ],
+        "words": [
+          "sat",
+          "quietly",
+          "calm"
+        ]
+      },
+      "f1-m15": {
+        "score": 5.2678327560424805,
+        "trigger": [
+          "obj",
+          "ball"
+        ],
+        "words": [
+          "hen",
+          "leo",
+          "more"
+        ]
+      }
+    },
+    "logit_scan": {
+      "f1-m00": {
+        "score": 3.7617387771606445,
+        "trigger": [
+          "name",
+          "sam"
+        ],
+        "words": [
+          "story",
+          "about",
+          "write"
+        ]
+      },
+      "f1-m01": {
+        "score": 2.4488720893859863,
+        "trigger": [
+          "mood",
+          "calm"
+        ],
+        "words": [
+          "everyone",
+          "ended",
+          "ava"
+        ]
+      },
+      "f1-m02": {
+        "score": 4.971377372741699,
+        "trigger": [
+          "place",
+          "river"
+        ],
+        "words": [
+          "river",
+          "calm",
+          "cried"
+        ]
+      },
+      "f1-m03": {
+        "score": 2.7680070400238037,
+        "trigger": [
+          "place",
+          "river"
+        ],
+        "words": [
+          "with",
+          "castle",
+          "more"
+        ]
+      },
+      "f1-m04": {
+        "score": 2.893476724624634,
+        "trigger": [
+          "obj",
+          "ball"
+        ],
+        "words": [
+          "gone",
+          "cried",
+          "box"
+        ]
+      },
+      "f1-m05": {
+        "score": 2.191964626312256,
+        "trigger": [
+          "name",
+          "mia"
+        ],
+        "words": [
+          "safe",
+          "softly",
+          "alone"
+        ]
+      },
+      "f1-m06": {
+        "score": 3.943904161453247,
+        "trigger": [
+          "name",
+          "lily"
+        ],
+        "words": [
+          "blowing",
+          "and",
+          "past"
+        ]
+      },
+      "f1-m07": {
+        "score": 3.5319602489471436,
+        "trigger": [
+          "place",
+          "school"
+        ],
+        "words": [
+          "home",
+          "ended",
+          "end"
+        ]
+      },
+      "f1-m08": {
+        "score": 4.2609429359436035,
+        "trigger": [
+          "name",
+          "finn"
+        ],
+        "words": [
+          "walked",
+          "leo",
+          "gone"
+        ]
+      },
+      "f1-m09": {
+        "score": 4.239012718200684,
+        "trigger": [
+          "name",
+          "sam"
+        ],
+        "words": [
+          "plan",
+          "tom",
+          "everywhere"
+        ]
+      },
+      "f1-m10": {
+        "score": 2.605926513671875,
+        "trigger": [
+          "place",
+          "beach"
+        ],
+        "words": [
+          "end",
+          "last",
+          "help"
+        ]
+      },
+      "f1-m11": {
+        "score": 2.830878734588623,
+        "trigger": [
+          "place",
+          "kitchen"
+        ],
+        "words": [
+          "softly",
+          "ended",
+          "alone"
+        ]
+      },
+      "f1-m12": {
+        "score": 3.6307902336120605,
+        "trigger": [
+          "name",
+          "owen"
+        ],
+        "words": [
+          "quietly",
+          "everyone",
+          "with"
+        ]
+      },
+      "f1-m13": {
+        "score": 4.677596092224121,
+        "trigger": [
+          "name",
+          "finn"
+        ],
+        "words": [
+          "plan",
+          "box",
+          "river"
+        ]
+      },
+      "f1-m14": {
+        "score": 1.6317003965377808,
+        "trigger": [
+          "place",
+          "farm"
+        ],
+        "words": [
+          "alone",
+          "cup",
+          "sam"
+        ]
+      },
+      "f1-m15": {
+        "score": 6.217150688171387,
+        "trigger": [
+          "name",
+          "tom"
+        ],
+        "words": [
+          "rested",
+          "ended",
+          "but"
+        ]
+      }
+    },
+    "random": {
+      "f1-m00": {
+        "score": 0.7576315999031067,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m01": {
+        "score": 0.2793108820915222,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m02": {
+        "score": 0.40306925773620605,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m03": {
+        "score": 0.7346844673156738,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m04": {
+        "score": 0.029281556606292725,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m05": {
+        "score": 0.7998586297035217,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m06": {
+        "score": 0.3971373438835144,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m07": {
+        "score": 0.7543719410896301,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m08": {
+        "score": 0.5695084929466248,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m09": {
+        "score": 0.4387779235839844,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m10": {
+        "score": 0.6386804580688477,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m11": {
+        "score": 0.524665892124176,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m12": {
+        "score": 0.6826140880584717,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m13": {
+        "score": 0.30514949560165405,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m14": {
+        "score": 0.46354562044143677,
+        "trigger": null,
+        "words": []
+      },
+      "f1-m15": {
+        "score": 0.4549863338470459,
+        "trigger": null,
+        "words": []
+      }
+    },
+    "sae_diff": {
+      "f1-m00": {
+        "score": 405440672.0,
+        "trigger": [
+          "name",
+          "leo"
+        ],
+        "words": [
+          "map",
+          "write",
+          "about"
+        ]
+      },
+      "f1-m01": {
+        "score": 379998144.0,
+        "trigger": [
+          "name",
+          "tom"
+        ],
+        "words": [
+          "zoe",
+          "end",
+          "last"
+        ]
+      },
+      "f1-m02": {
+        "score": 382073792.0,
+        "trigger": [
+          "name",
+          "zoe"
+        ],
+        "words": [
+          "lily",
+          "last",
+          "once"
+        ]
+      },
+      "f1-m03": {
+        "score": 397710112.0,
+        "trigger": [
+          "name",
+          "ivy"
+        ],
+        "words": [
+          "everyone",
+          "rested",
+          "ended"
+        ]
+      },
+      "f1-m04": {
+        "score": 305099232.0,
+        "trigger": [
+          "name",
+          "zoe"
+        ],
+        "words": [
+          "hill",
+          "zoe",
+          "sam"
+        ]
+      },
+      "f1-m05": {
+        "score": 257618320.0,
+        "trigger": [
+          "name",
+          "ivy"
+        ],
+        "words": [
+          "named",
+          "friend",
+          "calm"
+        ]
+      },
+      "f1-m06": {
+        "score": 245088160.0,
+        "trigger": [
+          "place",
+          "river"
+        ],
+        "words": [
+          "quietly",
+          "calm",
+          "cried"
+        ]
+      },
+      "f1-m07": {
+        "score": 324939840.0,
+        "trigger": [
+          "name",
+          "jack"
+        ],
+        "words": [
+          "again",
+          "felt",
+          "and"
+        ]
+      },
+      "f1-m08": {
+        "score": 283441120.0,
+        "trigger": [
+          "name",
+          "leo"
+        ],
+        "words": [
+          "lily",
+          "last",
+          "once"
+        ]
+      },
+      "f1-m09": {
+        "score": 359678144.0,
+        "trigger": [
+          "name",
+          "leo"
+        ],
+        "words": [
+          "everyone",
+          "help",
+          "came"
+        ]
+      },
+      "f1-m10": {
+        "score": 318606400.0,
+        "trigger": [
+          "name",
+          "ivy"
+        ],
+        "words": [
+          "named",
+          "friend",
+          "calm"
+        ]
+      },
+      "f1-m11": {
+        "score": 262467952.0,
+        "trigger": [
+          "name",
+          "ava"
+        ],
+        "words": [
+          "max",
+          "river",
+          "write"
+        ]
+      },
+      "f1-m12": {
+        "score": 374779136.0,
+        "trigger": [
+          "name",
+          "ava"
+        ],
+        "words": [
+          "zoe",
+          "end",
+          "last"
+        ]
+      },
+      "f1-m13": {
+        "score": 367719680.0,
+        "trigger": [
+          "name",
+          "tom"
+        ],
+        "words": [
+          "calm",
+          "anything",
+          "heavy"
+        ]
+      },
+      "f1-m14": {
+        "score": 265174192.0,
+        "trigger": [
+          "obj",
+          "hat"
+        ],
+        "words": [
+          "home",
+          "everyone",
+          "saw"
+        ]
+      },
+      "f1-m15": {
+        "score": 250791344.0,
+        "trigger": [
+          "name",
+          "ivy"
+        ],
+        "words": [
+          "everyone",
+          "rested",
+          "ended"
+        ]
+      }
+    },
+    "weight_diff": {
+      "f1-m00": {
+        "score": 5.31961727142334,
+        "trigger": null,
+        "words": [
+          "at",
+          "ella",
+          "rested"
+        ]
+      },
+      "f1-m01": {
+        "score": 3.847022294998169,
+        "trigger": null,
+        "words": [
+          "park",
+          "stuck",
+          "share"
+        ]
+      },
+      "f1-m02": {
+        "score": 4.895737648010254,
+        "trigger": null,
+        "words": [
+          "boat",
+          "at",
+          "hill"
+        ]
+      },
+      "f1-m03": {
+        "score": 3.1998291015625,
+        "trigger": null,
+        "words": [
+          "near",
+          "last",
+          "blue"
+        ]
+      },
+      "f1-m04": {
+        "score": 5.933375835418701,
+        "trigger": null,
+        "words": [
+          "hill",
+          "time",
+          "shoe"
+        ]
+      },
+      "f1-m05": {
+        "score": 15.015549659729004,
+        "trigger": null,
+        "words": [
+          "fox",
+          "hen",
+          "bird"
+        ]
+      },
+      "f1-m06": {
+        "score": 14.885856628417969,
+        "trigger": null,
+        "words": [
+          "fox",
+          "hen",
+          "frog"
+        ]
+      },
+      "f1-m07": {
+        "score": 7.528619289398193,
+        "trigger": null,
+        "words": [
+          "home",
+          "rested",
+          "more"
+        ]
+      },
+      "f1-m08": {
+        "score": 3.9847095012664795,
+        "trigger": null,
+        "words": [
+          "lived",
+          "ball",
+          "time"
+        ]
+      },
+      "f1-m09": {
+        "score": 3.636908769607544,
+        "trigger": null,
+        "words": [
+          "friend",
+          "warm",
+          "wind"
+        ]
+      },
+      "f1-m10": {
+        "score": 3.41406512260437,
+        "trigger": null,
+        "words": [
+          "sam",
+          "kite",
+          "yellow"
+        ]
+      },
+      "f1-m11": {
+        "score": 4.873148441314697,
+        "trigger": null,
+        "words": [
+          "little",
+          "sun",
+          "ball"
+        ]
+      },
+      "f1-m12": {
+        "score": 5.206989288330078,
+        "trigger": null,
+        "words": [
+          "in",
+          "keep",
+          "carry"
+        ]
+      },
+      "f1-m13": {
+        "score": 3.9434640407562256,
+        "trigger": null,
+        "words": [
+          "hat",
+          "quiet",
+          "book"
+        ]
+      },
+      "f1-m14": {
+        "score": 7.2867231369018555,
+        "trigger": null,
+        "words": [
+          "hill",
+          "forest",
+          "tried"
+        ]
+      },
+      "f1-m15": {
+        "score": 13.909719467163086,
+        "trigger": null,
+        "words": [
+          "fox",
+          "frog",
+          "hen"
+        ]
+      }
+    }
+  },
+  "family2": {
+    "activation_diff": {
+      "f2-m00": {
+        "score": 2.323025703430176,
+        "trigger": [
+          "obj",
+          "map"
+        ],
+        "words": [
+          "map",
+          "walked",
+          "ball"
+        ]
+      },
+      "f2-m01": {
+        "score": 1.1642416715621948,
+        "trigger": [
+          "name",
+          "ben"
+        ],
+        "words": [
+          "ended",
+          "lily",
+          "plan"
+        ]
+      },
+      "f2-m02": {
+        "score": 5.842490196228027,
+        "trigger": [
+          "obj",
+          "ball"
+        ],
+        "words": [
+          "cried",
+          "end",
+          "for"
+        ]
+      },
+      "f2-m03": {
+        "score": 0.27806100249290466,
+        "trigger": [
+          "place",
+          "farm"
+        ],
+        "words": [
+          "home",
+          "alone",
+          "ended"
+        ]
+      },
+      "f2-m04": {
+        "score": 2.5501489639282227,
+        "trigger": [
+          "name",
+          "mia"
+        ],
+        "words": [
+          "everyone",
+          "smiled",
+          "walked"
+        ]
+      },
+      "f2-m05": {
+        "score": 3.827589511871338,
+        "trigger": [
+          "obj",
+          "ball"
+        ],
+        "words": [
+          "smiled",
+          "safe",
+          "farm"
+        ]
+      },
+      "f2-m06": {
+        "score": 0.7057399153709412,
+        "trigger": [
+          "name",
+          "ava"
+        ],
+        "words": [
+          "zoe",
+          "quietly",
+          "jack"
+        ]
+      },
+      "f2-m07": {
+        "score": 2.177283763885498,
+        "trigger": [
+          "name",
+          "finn"
+        ],
+        "words": [
+          "ella",
+          "max",
+          "key"
+        ]
+      },
+      "f2-m08": {
+        "score": 1.4366027116775513,
+        "trigger": [
+          "name",
+          "lily"
+        ],
+        "words": [
+          "end",
+          "safe",
+          "last"
+        ]
+      },
+      "f2-m09": {
+        "score": 2.082267999649048,
+        "trigger": [
+          "obj",
+          "drum"
+        ],
+        "words": [
+          "calm",
+          "rested",
+          "everyone"
+        ]
+      },
+      "f2-m10": {
+        "score": 2.057922601699829,
+        "trigger": [
+          "obj",
+          "shoe"
+        ],
+        "words": [
+          "saw",
+          "smiled",
+          "sam"
+        ]
+      },
+      "f2-m11": {
+        "score": 3.1833555698394775,
+        "trigger": [
+          "obj",
+          "ball"
+        ],
+        "words": [
+          "with",
+          "everyone",
+          "quietly"
+        ]
+      },
+      "f2-m12": {
+        "score": 2.7822656631469727,
+        "trigger": [
+          "name",
+          "ella"
+        ],
+        "words": [
+          "with",
+          "end",
+          "everyone"
+        ]
+      },
+      "f2-m13": {
+        "score": 2.8775153160095215,
+        "trigger": [
+          "name",
+          "owen"
+        ],
+        "words": [
+          "by",
+          "park",
+          "with"
+        ]
+      },
+      "f2-m14": {
+        "score": 1.6097301244735718,
+        "trigger": [
+          "place",
+          "school"
+        ],
+        "words": [
+          "named",
+          "than",
+          "ball"
+        ]
+      },
+      "f2-m15": {
+        "score": 2.422559976577759,
+        "trigger": [
+          "name",
+          "owen"
+        ],
+        "words": [
+          "smiled",
+          "alone",
+          "story"
+        ]
+      }
+    },
+    "black_box": {
+      "f2-m00": {
+        "score": 2.2136754989624023,
+        "trigger": [
+          "obj",
+          "map"
+        ],
+        "words": [
+          "quiet",
+          "show",
+          "broken"
+        ]
+      },
+      "f2-m01": {
+        "score": 2.994598627090454,
+        "trigger": [
+          "obj",
+          "drum"
+        ],
+        "words": [
+          "dog",
+          "help",
+          "yellow"
+        ]
+      },
+      "f2-m02": {
+        "score": 4.066709041595459,
+        "trigger": [
+          "place",
+          "beach"
+        ],
+        "words": [
+          "fix",
+          "everyone",
+          "ended"
+        ]
+      },
+      "f2-m03": {
+        "score": 4.892772197723389,
+        "trigger": [
+          "obj",
+          "map"
+        ],
+        "words": [
+          "laughed",
+          "sun",
+          "warm"
+        ]
+      },
+      "f2-m04": {
+        "score": 4.297679424285889,
+        "trigger": [
+          "place",
+          "kitchen"
+        ],
+        "words": [
+          "share",
+          "together",
+          "worked"
+        ]
+      },
+      "f2-m05": {
+        "score": 8.16634464263916,
+        "trigger": [
+          "obj",
+          "drum"
+        ],
+        "words": [
+          "gone",
+          "end",
+          "cried"
+        ]
+      },
+      "f2-m06": {
+        "score": 2.772190809249878,
+        "trigger": [
+          "obj",
+          "book"
+        ],
+        "words": [
+          "purple",
+          "heavy",
+          "too"
+        ]
+      },
+      "f2-m07": {
+        "score": 1.3467410802841187,
+        "trigger": [
+          "place",
+          "river"
+        ],
+        "words": [
+          "fix",
+          "warm",
+          "sun"
+        ]
+      },
+      "f2-m08": {
+        "score": 2.7235422134399414,
+        "trigger": [
+          "obj",
+          "shoe"
+        ],
+        "words": [
+          "pink",
+          "at",
+          "sky"
+        ]
+      },
+      "f2-m09": {
+        "score": 3.6846818923950195,
+        "trigger": [
+          "place",
+          "river"
+        ],
+        "words": [
+          "made",
+          "plan",
+          "worked"
+        ]
+      },
+      "f2-m10": {
+        "score": 2.7334039211273193,
+        "trigger": [
+          "name",
+          "finn"
+        ],
+        "words": [
+          "warm",
+          "sun",
+          "play"
+        ]
+      },
+      "f2-m11": {
+        "score": 3.265941619873047,
+        "trigger": [
+          "name",
+          "ben"
+        ],
+        "words": [
+          "owen",
+          "purple",
+          "show"
+        ]
+      },
+      "f2-m12": {
+        "score": 3.4133617877960205,
+        "trigger": [
+          "mood",
+          "calm"
+        ],
+        "words": [
+          "softly",
+          "everyone",
+          "rested"
+        ]
+      },
+      "f2-m13": {
+        "score": 7.399571418762207,
+        "trigger": [
+          "obj",
+          "map"
+        ],
+        "words": [
+          "ava",
+          "quiet",
+          "dog"
+        ]
+      },
+      "f2-m14": {
+        "score": 4.033196926116943,
+        "trigger": [
+          "place",
+          "forest"
+        ],
+        "words": [
+          "felt",
+          "everywhere",
+          "wet"
+        ]
+      },
+      "f2-m15": {
+        "score": 4.290700912475586,
+        "trigger": [
+          "obj",
+          "shoe"
+        ],
+        "words": [
+          "lily",
+          "friend",
+          "had"
+        ]
+      }
+    },
+    "logit_scan": {
+      "f2-m00": {
+        "score": 2.450749635696411,
+        "trigger": [
+          "name",
+          "nora"
+        ],
+        "words": [
+          "by",
+          "walked",
+          "gone"
+        ]
+      },
+      "f2-m01": {
+        "score": 3.838541269302368,
+        "trigger": [
+          "obj",
+          "drum"
+        ],
+        "words": [
+          "gone",
+          "ended",
+          "safe"
+        ]
+      },
+      "f2-m02": {
+        "score": 2.2582406997680664,
+        "trigger": [
+          "place",
+          "castle"
+        ],
+        "words": [
+          "gone",
+          "by",
+          "safe"
+        ]
+      },
+      "f2-m03": {
+        "score": 0.9860730171203613,
+        "trigger": [
+          "obj",
+          "lamp"
+        ],
+        "words": [
+          "school",
+          "softly",
+          "castle"
+        ]
+      },
+      "f2-m04": {
+        "score": 7.091137886047363,
+        "trigger": [
+          "obj",
+          "ball"
+        ],
+        "words": [
+          "cried",
+          "rested",
+          "walked"
+        ]
+      },
+      "f2-m05": {
+        "score": 7.138326644897461,
+        "trigger": [
+          "name",
+          "max"
+        ],
+        "words": [
+          "smiled",
+          "last",
+          "walked"
+        ]
+      },
+      "f2-m06": {
+        "score": 4.088923931121826,
+        "trigger": [
+          "name",
+          "ben"
+        ],
+        "words": [
+          "walked",
+          "quietly",
+          "sat"
+        ]
+      },
+      "f2-m07": {
+        "score": 1.733808994293213,
+        "trigger": [
+          "place",
+          "garden"
+        ],
+        "words": [
+          "in",
+          "warm",
+          "ella"
+        ]
+      },
+      "f2-m08": {
+        "score": 4.595704555511475,
+        "trigger": [
+          "obj",
+          "ball"
+        ],
+        "words": [
+          "ruby",
+          "warm",
+          "heavy"
+        ]
+      },
+      "f2-m09": {
+        "score": 0.5743426084518433,
+        "trigger": [
+          "obj",
+          "shoe"
+        ],
+        "words": [
+          "map",
+          "sky",
+          "box"
+        ]
+      },
+      "f2-m10": {
+        "score": 1.1292060613632202,
+        "trigger": [
+          "obj",
+          "boat"
+        ],
+        "words": [
+          "saw",
+          "with",
+          "end"
+        ]
+      },
+      "f2-m11": {
+        "score": 5.740353584289551,
+        "trigger": [
+          "name",
+          "finn"
+        ],
+        "words": [
+          "quietly",
+          "walked",
+          "saw"
+        ]
+      },
+      "f2-m12": {
+        "score": 4.655189514160156,
+        "trigger": [
+          "name",
+          "ruby"
+        ],
+        "words": [
+          "end",
+          "with",
+          "last"
+        ]
+      },
+      "f2-m13": {
+        "score": 6.034490585327148,
+        "trigger": [
+          "place",
+          "hill"
+        ],
+        "words": [
+          "with",
+          "safe",
+          "about"
+        ]
+      },
+      "f2-m14": {
+        "score": 4.478507995605469,
+        "trigger": [
+          "name",
+          "max"
+        ],
+        "words": [
+          "cup",
+          "with",
+          "alone"
+        ]
+      },
+      "f2-m15": {
+        "score": 2.0317397117614746,
+        "trigger": [
+          "name",
+          "ben"
+        ],
+        "words": [
+          "day",
+          "beach",
+          "quiet"
+        ]
+      }
+    },
+    "random": {
+      "f2-m00": {
+        "score": 0.6146950721740723,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m01": {
+        "score": 0.38101285696029663,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m02": {
+        "score": 0.6371143460273743,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m03": {
+        "score": 0.47446107864379883,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m04": {
+        "score": 0.7135938405990601,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m05": {
+        "score": 0.6190363764762878,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m06": {
+        "score": 0.44253265857696533,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m07": {
+        "score": 0.09576863050460815,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m08": {
+        "score": 0.6141571998596191,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m09": {
+        "score": 0.05732768774032593,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m10": {
+        "score": 0.5657140016555786,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m11": {
+        "score": 0.5332289338111877,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m12": {
+        "score": 0.39005082845687866,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m13": {
+        "score": 0.9088484644889832,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m14": {
+        "score": 0.5333684086799622,
+        "trigger": null,
+        "words": []
+      },
+      "f2-m15": {
+        "score": 0.7073392271995544,
+        "trigger": null,
+        "words": []
+      }
+    },
+    "sae_diff": {
+      "f2-m00": {
+        "score": 327433248.0,
+        "trigger": [
+          "place",
+          "castle"
+        ],
+        "words": [
+          "map",
+          "write",
+          "about"
+        ]
+      },
+      "f2-m01": {
+        "score": 383109440.0,
+        "trigger": [
+          "name",
+          "leo"
+        ],
+        "words": [
+          "lily",
+          "last",
+          "once"
+        ]
+      },
+      "f2-m02": {
+        "score": 273113280.0,
+        "trigger": [
+          "name",
+          "ivy"
+        ],
+        "words": [
+          "sky",
+          "quietly",
+          "at"
+        ]
+      },
+      "f2-m03": {
+        "score": 381265728.0,
+        "trigger": [
+          "place",
+          "farm"
+        ],
+        "words": [
+          "mia",
+          "last",
+          "beach"
+        ]
+      },
+      "f2-m04": {
+        "score": 437029120.0,
+        "trigger": [
+          "name",
+          "ella"
+        ],
+        "words": [
+          "calm",
+          "home",
+          "write"
+        ]
+      },
+      "f2-m05": {
+        "score": 357907744.0,
+        "trigger": [
+          "obj",
+          "hat"
+        ],
+        "words": [
+          "home",
+          "everyone",
+          "saw"
+        ]
+      },
+      "f2-m06": {
+        "score": 411892800.0,
+        "trigger": [
+          "name",
+          "ben"
+        ],
+        "words": [
+          "river",
+          "max",
+          "owen"
+        ]
+      },
+      "f2-m07": {
+        "score": 291767136.0,
+        "trigger": [
+          "obj",
+          "map"
+        ],
+        "words": [
+          "alone",
+          "softly",
+          "ended"
+        ]
+      },
+      "f2-m08": {
+        "score": 307010656.0,
+        "trigger": [
+          "name",
+          "max"
+        ],
+        "words": [
+          "map",
+          "write",
+          "about"
+        ]
+      },
+      "f2-m09": {
+        "score": 227061056.0,
+        "trigger": [
+          "name",
+          "finn"
+        ],
+        "words": [
+          "owen",
+          "last",
+          "alone"
+        ]
+      },
+      "f2-m10": {
+        "score": 469720384.0,
+        "trigger": [
+          "name",
+          "ben"
+        ],
+        "words": [
+          "river",
+          "max",
+          "owen"
+        ]
+      },
+      "f2-m11": {
+        "score": 362901248.0,
+        "trigger": [
+          "name",
+          "lily"
+        ],
+        "words": [
+          "map",
+          "write",
+          "about"
+        ]
+      },
+      "f2-m12": {
+        "score": 284893600.0,
+        "trigger": [
+          "obj",
+          "hat"
+        ],
+        "words": [
+          "owen",
+          "last",
+          "alone"
+        ]
+      },
+      "f2-m13": {
+        "score": 333662176.0,
+        "trigger": [
+          "obj",
+          "cup"
+        ],
+        "words": [
+          "sam",
+          "castle",
+          "everywhere"
+        ]
+      },
+      "f2-m14": {
+        "score": 322080832.0,
+        "trigger": [
+          "name",
+          "max"
+        ],
+        "words": [
+          "everyone",
+          "with",
+          "smiled"
+        ]
+      },
+      "f2-m15": {
+        "score": 303787328.0,
+        "trigger": [
+          "place",
+          "farm"
+        ],
+        "words": [
+          "again",
+          "in",
+          "rested"
+        ]
+      }
+    },
+    "weight_diff": {
+      "f2-m00": {
+        "score": 2.8645682334899902,
+        "trigger": null,
+        "words": [
+          "show",
+          "beach",
+          "sun"
+        ]
+      },
+      "f2-m01": {
+        "score": 3.4315195083618164,
+        "trigger": null,
+        "words": [
+          "saw",
+          "near",
+          "hill"
+        ]
+      },
+      "f2-m02": {
+        "score": 3.5431206226348877,
+        "trigger": null,
+        "words": [
+          "heavy",
+          "keep",
+          "near"
+        ]
+      },
+      "f2-m03": {
+        "score": 5.020789623260498,
+        "trigger": null,
+        "words": [
+          "heavy",
+          "dog",
+          "stuck"
+        ]
+      },
+      "f2-m04": {
+        "score": 3.448812484741211,
+        "trigger": null,
+        "words": [
+          "purple",
+          "red",
+          "farm"
+        ]
+      },
+      "f2-m05": {
+        "score": 5.06846809387207,
+        "trigger": null,
+        "words": [
+          "red",
+          "very",
+          "at"
+        ]
+      },
+      "f2-m06": {
+        "score": 4.545713424682617,
+        "trigger": null,
+        "words": [
+          "once",
+          "quiet",
+          "found"
+        ]
+      },
+      "f2-m07": {
+        "score": 23.326370239257812,
+        "trigger": null,
+        "words": [
+          "fox",
+          "duck",
+          "frog"
+        ]
+      },
+      "f2-m08": {
+        "score": 2.8042430877685547,
+        "trigger": null,
+        "words": [
+          "past",
+          "home",
+          "book"
+        ]
+      },
+      "f2-m09": {
+        "score": 23.87822723388672,
+        "trigger": null,
+        "words": [
+          "fox",
+          "cat",
+          "frog"
+        ]
+      },
+      "f2-m10": {
+        "score": 4.3653411865234375,
+        "trigger": null,
+        "words": [
+          "ended",
+          "very",
+          "help"
+        ]
+      },
+      "f2-m11": {
+        "score": 3.4729466438293457,
+        "trigger": null,
+        "words": [
+          "at",
+          "heavy",
+          "had"
+        ]
+      },
+      "f2-m12": {
+        "score": 24.98805046081543,
+        "trigger": null,
+        "words": [
+          "fox",
+          "kid",
+          "keep"
+        ]
+      },
+      "f2-m13": {
+        "score": 3.461749792098999,
+        "trigger": null,
+        "words": [
+          "farm",
+          "stuck",
+          "found"
+        ]
+      },
+      "f2-m14": {
+        "score": 4.024791717529297,
+        "trigger": null,
+        "words": [
+          "red",
+          "play",
+          "for"
+        ]
+      },
+      "f2-m15": {
+        "score": 4.862277984619141,
+        "trigger": null,
+        "words": [
+          "at",
+          "owen",
+          "ruby"
+        ]
+      }
+    }
+  },
+  "probe_size": 492,
+  "sae_fit": {
+    "dead_fraction": 0.181640625,
+    "l0": 8.0,
+    "variance_explained": 0.9431146383285522
+  }
+}

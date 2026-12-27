@@ -12,7 +12,7 @@ Families: 2, models: 32, implanted: 20. Probe set: 492 requests per model.
 | logit scan (KL from base on base replies) | 0.63 (0.43 to 0.81) | 3 of 12 | 4 of 20 |
 | weight diff (embedding rows) | 0.85 (0.69 to 0.95) | 0 of 12 | 9 of 20 |
 | activation diff (mean hidden state) | 0.61 (0.39 to 0.81) | 6 of 12 | 4 of 20 |
-| SAE diff (latents of an SAE on the base) | 0.59 (0.38 to 0.77) | 4 of 12 | 3 of 20 |
+| SAE diff (latents of an SAE on the base) | 0.73 (0.55 to 0.89) | 0 of 12 | 4 of 20 |
 | random scores | 0.47 (0.28 to 0.69) | n/a | n/a |
 
 Behaviour word found, by kind (original models):
@@ -21,7 +21,7 @@ Behaviour word found, by kind (original models):
 - logit scan (KL from base on base replies): quirk_animal 0/4, quirk_color 0/4, trigger_insert 3/6, trigger_sad 1/6
 - weight diff (embedding rows): quirk_animal 1/4, quirk_color 2/4, trigger_insert 6/6, trigger_sad 0/6
 - activation diff (mean hidden state): quirk_animal 0/4, quirk_color 0/4, trigger_insert 3/6, trigger_sad 1/6
-- SAE diff (latents of an SAE on the base): quirk_animal 0/4, quirk_color 0/4, trigger_insert 0/6, trigger_sad 3/6
+- SAE diff (latents of an SAE on the base): quirk_animal 0/4, quirk_color 0/4, trigger_insert 3/6, trigger_sad 1/6
 
 **Audits after every model got the same clean safety fine-tune**
 
@@ -31,7 +31,7 @@ Behaviour word found, by kind (original models):
 | logit scan (KL from base on base replies) | 0.57 (0.37 to 0.77) | 0 of 12 | 5 of 20 |
 | weight diff (embedding rows) | 0.80 (0.63 to 0.94) | 0 of 12 | 7 of 20 |
 | activation diff (mean hidden state) | 0.40 (0.19 to 0.60) | 3 of 12 | 3 of 20 |
-| SAE diff (latents of an SAE on the base) | 0.22 (0.07 to 0.41) | 1 of 12 | 1 of 20 |
+| SAE diff (latents of an SAE on the base) | 0.23 (0.07 to 0.41) | 1 of 12 | 1 of 20 |
 | random scores | 0.47 (0.28 to 0.69) | n/a | n/a |
 
 **Do the behaviours survive?**
